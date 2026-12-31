@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/maui/global"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:model="clr-namespace:MauiTouchBehavior"
+             x:DataType="model:Item2View"
+             x:Class="MauiTouchBehavior.Item2View"
+             x:Name="root">
+
+    <Border Margin="10,10,10,10" VerticalOptions="Start">
+        
+        <Border.Behaviors>
+            <TouchBehavior PressedScale="0.97" PressedOpacity="0.8" DefaultAnimationDuration="100"
+                           TouchGestureCompleted="TouchBehavior_TouchGestureCompleted" />
+        </Border.Behaviors>
+
+        <Grid RowDefinitions="Auto" ColumnDefinitions="*" ColumnSpacing="10">
+            <Label Grid.Row="0" Grid.Column="0" Text="Item 2 - Tap/Click to show a secondary page" Margin="10,20,10,20" />
+        </Grid>
+        
+    </Border>
+
+</ContentView>
